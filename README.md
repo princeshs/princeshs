@@ -19,7 +19,7 @@ I am a **B.Tech undergraduate in Artificial Intelligence & Data Science at IIT P
 I enjoy solving **theoretically grounded problems** and transforming them into **practical, efficient solutions**.
 
 - 🎓 **IIT Patna (2024 – 2028)** | CGPA: **7.62**
-- 💡 Interests: **Machine Learning, System Design**
+- 💡 Interests: **Machine Learning, Low Level System Design**
 - 🧠 Strong focus on **problem-solving & mathematical reasoning**
 - 🚀 Continuously improving skills in **ML, DSA, and systems**
 - 🤝 Actively involved in **student leadership & initiatives**
