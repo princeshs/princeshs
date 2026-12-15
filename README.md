@@ -52,7 +52,7 @@ My current learning path: byte-level tokenization, next-token prediction, Transf
       <p><b>Recommender Systems · Full Stack</b></p>
       <p>A personalized movie and TV discovery platform for <b>29,885 titles</b>, combining TF-IDF content similarity and ALS collaborative filtering with user taste profiles, cold-start onboarding, recommendation explanations, and LRU caching.</p>
       <p><code>FastAPI</code> <code>React</code> <code>scikit-learn</code> <code>SQLite</code> <code>TMDB API</code></p>
-      <p><a href="https://tv-shows-recommendation-system.vercel.app/">Live demo</a> · <a href="https://github.com/princeshs/tv_shows_recommendation_system/blob/main/ARCHITECTURE.md">Architecture</a></p>
+      <p><a href="https://github.com/princeshs/tv_shows_recommendation_system/blob/main/ARCHITECTURE.md">Architecture</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/princeshs/CampusKart">CampusKart</a></h3>
