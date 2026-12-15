@@ -1,29 +1,31 @@
 <div align="center">
 
-Prince Kumar
+# Prince Kumar
 
-AI & ML Engineering · LLM Systems · Software Engineering
+### AI & ML Engineering · LLM Systems · Software Engineering
 
-Third-year B.Tech in Artificial Intelligence & Data Science
+**Third-year B.Tech in Artificial Intelligence & Data Science**  
 Indian Institute of Technology Patna · 2024–2028
 
-  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-kumar-iitp) [![Email](https://img.shields.io/badge/Email-Contact-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:princevippassana@gmail.com) [![Repositories](https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/princeshs?tab=repositories)
 
 </div>
 
+---
+
 I’m interested in building intelligent software and understanding the systems that make it work — from retrieval and model evaluation to efficient inference and backend engineering. I enjoy turning research papers and technical ideas into working implementations, then measuring what actually improves.
 
-Currently building
+## Currently building
 
-SwiftLLM · LLM inference engine
+### [SwiftLLM](https://github.com/princeshs/SwiftLLM) · LLM inference engine
 
-In development — A resource-efficient inference and benchmarking project to understand how autoregressive Transformer inference works and how caching changes its computational and memory costs.
+> **In development** — A resource-efficient inference and benchmarking project to understand how autoregressive Transformer inference works and how caching changes its computational and memory costs.
 
 My current learning path: byte-level tokenization, next-token prediction, Transformer implementation in PyTorch, and then a comparison of inference with and without a KV cache. The target is to measure latency, throughput, and memory usage on accessible hardware rather than assume that an optimization works.
 
-PyTorch · Transformers · KV caching · Performance benchmarking
+`PyTorch` · `Transformers` · `KV caching` · `Performance benchmarking`
 
-Selected work
+## Selected work
 
 <table>
   <tr>
@@ -65,57 +67,38 @@ Selected work
 <details>
 <summary><b>Evaluation notes &amp; trade-offs</b></summary>
 
-ResearchPilot: Five retrieval/workflow ablations were evaluated over 30 held-out questions per arm. The verifier achieved 0.922 Macro-F1 (95% CI: 0.863–0.962). Not every retrieval or citation-improvement target was met; the full benchmark documents both successes and failures.
-
-Battery SOH: Evaluated across NASA and CALCE datasets using cell-held-out validation and three seeds. The pooled wide-and-deep GP achieved 9.48% RMSE with 96.6% coverage of its 95% prediction intervals. For CALCE, selective symbolic residual correction improved the base model's RMSE to 4.39% with 97.3% coverage; several point-prediction baselines achieved lower RMSE.
+- **ResearchPilot:** Five retrieval/workflow ablations were evaluated over 30 held-out questions per arm. The verifier achieved 0.922 Macro-F1 (95% CI: 0.863–0.962). Not every retrieval or citation-improvement target was met; the full benchmark documents both successes and failures.
+- **Battery SOH:** Evaluated across NASA and CALCE datasets using cell-held-out validation and three seeds. The pooled wide-and-deep GP achieved 9.48% RMSE with 96.6% coverage of its 95% prediction intervals. For CALCE, selective symbolic residual correction improved the base model's RMSE to 4.39% with 97.3% coverage; several point-prediction baselines achieved lower RMSE.
 
 </details>
 
-Toolkit
+## Toolkit
 
+| | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` `C++` `C` `JavaScript` `TypeScript` `SQL` |
+| **ML & deep learning** | `PyTorch` `GPyTorch` `scikit-learn` `XGBoost` `NumPy` `Pandas` `SHAP` `LIME` |
+| **LLM & retrieval systems** | `LangGraph` `Hybrid RAG` `GraphRAG` `Qdrant` `Neo4j` |
+| **Backend & web** | `FastAPI` `React` `Node.js` `Express` `Socket.IO` `Streamlit` `REST APIs` |
+| **Data & development** | `MongoDB` `MySQL` `SQLite` `Git` `GitHub` `Linux` |
 
+**Currently studying:** Transformer internals, deep learning, information retrieval, and efficient LLM inference.  
+**Core foundations:** Data structures & algorithms, machine learning, NLP, operating systems, computer networks, databases, probability, and linear algebra.
 
-Technologies
+## Beyond the code
 
-Languages
+- **Bihar Mathematics Olympiad 2021:** State Rank 1
+- **IOQJS 2021:** Qualified; among the top 10% in Bihar
+- **INMO 2020:** Participated
+- **Certifications:** Machine Learning Specialization (Stanford Online / DeepLearning.AI); Deep Learning (DeepLearning.AI)
+- **IIT Patna:** Former MPR Manager, E-Cell (E-Summit 2026); former Syahi core member and NSS volunteer; Inter-IIT Cultural Meet 7.0 logistics and hospitality team (3,000+ participants)
 
-Python C++ C JavaScript TypeScript SQL
-
-ML & deep learning
-
-PyTorch GPyTorch scikit-learn XGBoost NumPy Pandas SHAP LIME
-
-LLM & retrieval systems
-
-LangGraph Hybrid RAG GraphRAG Qdrant Neo4j
-
-Backend & web
-
-FastAPI React Node.js Express Socket.IO Streamlit REST APIs
-
-Data & development
-
-MongoDB MySQL SQLite Git GitHub Linux
-
-Currently studying: Transformer internals, deep learning, information retrieval, and efficient LLM inference.
-Core foundations: Data structures & algorithms, machine learning, NLP, operating systems, computer networks, databases, probability, and linear algebra.
-
-Beyond the code
-
-Bihar Mathematics Olympiad 2021: State Rank 1
-
-IOQJS 2021: Qualified; among the top 10% in Bihar
-
-INMO 2020: Participated
-
-Certifications: Machine Learning Specialization (Stanford Online / DeepLearning.AI); Deep Learning (DeepLearning.AI)
-
-IIT Patna: Former MPR Manager, E-Cell (E-Summit 2026); former Syahi core member and NSS volunteer; Inter-IIT Cultural Meet 7.0 logistics and hospitality team (3,000+ participants)
+---
 
 <div align="center">
 
-Interested in AI/ML, LLM engineering, and software development opportunities.
+**Interested in AI/ML, LLM engineering, and software development opportunities.**
 
-Explore my repositories · Connect on LinkedIn
+[Explore my repositories](https://github.com/princeshs?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/prince-kumar-iitp)
 
 </div>
