@@ -1,276 +1,121 @@
-# 👋 Hi, I'm Prince Kumar
+<div align="center">
 
-<h3 align="center">
-B.Tech in Artificial Intelligence & Data Science <br/>
-Indian Institute of Technology, Patna 🇮🇳
-</h3>
+Prince Kumar
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Undergraduate+%40+IIT+Patna;Machine+Learning+%7C+NLP+%7C+Algorithms;Full-Stack+Development+%7C+Systems;Building+Practical+AI+%26+Software+Systems;Always+Learning%2C+Always+Building" />
-</p>
+AI & ML Engineering · LLM Systems · Software Engineering
 
-<p align="center">
-  <a href="https://github.com/princeshs">
-    <img src="https://img.shields.io/badge/GitHub-princeshs-181717?style=flat&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/prince-kumar-iitp">
-    <img src="https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
+Third-year B.Tech in Artificial Intelligence & Data Science
+Indian Institute of Technology Patna · 2024–2028
 
----
+  
 
-## 👨‍💻 About Me
+</div>
 
-I'm a **B.Tech undergraduate in Artificial Intelligence & Data Science at IIT Patna**, interested in building intelligent systems while developing a strong understanding of the software and systems underneath them.
+I’m interested in building intelligent software and understanding the systems that make it work — from retrieval and model evaluation to efficient inference and backend engineering. I enjoy turning research papers and technical ideas into working implementations, then measuring what actually improves.
 
-My interests currently span:
+Currently building
 
-* 🤖 **Machine Learning & Natural Language Processing**
-* 🧠 **Algorithms & Mathematical Problem Solving**
-* ⚙️ **Operating Systems & Computer Networks**
-* 💻 **Full-Stack & Backend Engineering**
-* 📊 **Data Science & Applied Mathematics**
+SwiftLLM · LLM inference engine
 
-I enjoy taking ideas from **theory → implementation → working systems**, whether that's building recommendation algorithms, designing real-time applications, or understanding how software interacts with underlying systems.
+In development — A resource-efficient inference and benchmarking project to understand how autoregressive Transformer inference works and how caching changes its computational and memory costs.
 
-* 🎓 **IIT Patna** — B.Tech AI & Data Science, **2024–2028**
-* 📈 **CGPA: 7.62**
-* 🧠 Strong foundation in **DSA, mathematics, ML, and software development**
-* 🚀 Currently deepening my understanding of **ML, NLP, OS, and Computer Networks**
-* 🔨 Building full-stack and AI-driven applications
-* 📚 Continuously exploring **systems, algorithms, and intelligent applications**
+My current learning path: byte-level tokenization, next-token prediction, Transformer implementation in PyTorch, and then a comparison of inference with and without a KV cache. The target is to measure latency, throughput, and memory usage on accessible hardware rather than assume that an optimization works.
 
----
+PyTorch · Transformers · KV caching · Performance benchmarking
 
-## 🚀 Featured Projects
+Selected work
 
-### 🛒 CampusKart — College Marketplace
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/princeshs/ResearchPilot">ResearchPilot</a></h3>
+      <p><b>Agentic AI · Information Retrieval</b></p>
+      <p>An evidence-grounded scientific research assistant with a four-node LangGraph workflow, hybrid dense/BM25 retrieval, cross-encoder reranking, Neo4j GraphRAG, and claim-level citation verification.</p>
+      <p><b>61</b> papers · <b>5,495</b> indexed chunks<br/><b>0.922</b> verifier Macro-F1 on 100 claim–evidence pairs</p>
+      <p><code>LangGraph</code> <code>Qdrant</code> <code>Neo4j</code> <code>FastAPI</code> <code>React</code></p>
+      <p><a href="https://github.com/princeshs/ResearchPilot/blob/main/docs/FINAL_REPORT.md">Final report</a> · <a href="https://github.com/princeshs/ResearchPilot/blob/main/experiments/results/controlled_flash_lite/e1_e5_benchmark.md">Benchmark</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/princeshs/WD-GPR-SR-Battery-SOH">WD-GPR-SR</a></h3>
+      <p><b>Applied ML · Uncertainty Quantification</b></p>
+      <p>Battery state-of-health prediction with a wide-and-deep sparse variational Gaussian process, 64 inducing points, and selectively gated uncertainty-weighted symbolic residual correction.</p>
+      <p><b>40</b> cells · <b>7,817</b> clean cycles<br/><b>4.59% → 4.39%</b> CALCE RMSE after residual correction</p>
+      <p><code>PyTorch</code> <code>GPyTorch</code> <code>Symbolic regression</code> <code>LOCO-CV</code></p>
+      <p><a href="https://github.com/princeshs/WD-GPR-SR-Battery-SOH/blob/main/2401AI38_MLProject.ipynb">Notebook</a> · <a href="https://drive.google.com/file/d/1lOkQKu9spHlPYYTAfS8v5HF0fzgnKlgz/view?usp=drive_link">Report</a> · <a href="https://drive.google.com/file/d/1FL6QtrUMaV6bsd1N0kYHoHCqg-oWbylW/view?usp=sharing">Poster</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/princeshs/tv_shows_recommendation_system">VistaVibe</a></h3>
+      <p><b>Recommender Systems · Full Stack</b></p>
+      <p>A personalized movie and TV discovery platform for <b>29,885 titles</b>, combining TF-IDF content similarity and ALS collaborative filtering with user taste profiles, cold-start onboarding, recommendation explanations, and LRU caching.</p>
+      <p><code>FastAPI</code> <code>React</code> <code>scikit-learn</code> <code>SQLite</code> <code>TMDB API</code></p>
+      <p><a href="https://tv-shows-recommendation-system.vercel.app/">Live demo</a> · <a href="https://github.com/princeshs/tv_shows_recommendation_system/blob/main/ARCHITECTURE.md">Architecture</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/princeshs/CampusKart">CampusKart</a></h3>
+      <p><b>Backend Engineering · Real-Time Systems</b></p>
+      <p>A campus-restricted marketplace with student email verification, JWT-based authentication, live time-limited auctions, product moderation, and a Socket.IO messaging prototype.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Socket.IO</code></p>
+      <p><a href="https://github.com/princeshs/CampusKart">Source code</a></p>
+    </td>
+  </tr>
+</table>
 
-A verified peer-to-peer marketplace built exclusively for college students.
+<details>
+<summary><b>Evaluation notes &amp; trade-offs</b></summary>
 
-**What I worked on:**
+ResearchPilot: Five retrieval/workflow ablations were evaluated over 30 held-out questions per arm. The verifier achieved 0.922 Macro-F1 (95% CI: 0.863–0.962). Not every retrieval or citation-improvement target was met; the full benchmark documents both successes and failures.
 
-* 🔐 Implemented **college email OTP verification** for identity validation
-* 🔑 Built authentication using **JWT + refresh tokens** with role-based access
-* 💬 Developed **real-time buyer-seller messaging** using Socket.io/WebSockets
-* 🔨 Implemented **live, time-limited bidding** for campus auctions
-* 🛡️ Added message rate limiting, active thread limits, and moderation controls
-* ⚙️ Built the backend using **Node.js + Express + MongoDB**
-* 🖼️ Integrated optimized media handling and an **Admin Moderation Dashboard**
+Battery SOH: Evaluated across NASA and CALCE datasets using cell-held-out validation and three seeds. The pooled wide-and-deep GP achieved 9.48% RMSE with 96.6% coverage of its 95% prediction intervals. For CALCE, selective symbolic residual correction improved the base model's RMSE to 4.39% with 97.3% coverage; several point-prediction baselines achieved lower RMSE.
 
-**Tech:** `React` `Tailwind CSS` `Node.js` `Express` `MongoDB` `Socket.io` `JWT` `ImageKit`
+</details>
 
-[![GitHub](https://img.shields.io/badge/View%20on-GitHub-181717?style=flat\&logo=github)](https://github.com/princeshs/CampusKart)
+Toolkit
 
----
 
-### 🎬 VistaVibe — AI Movie & TV Recommendation Platform
 
-A full-stack recommendation platform covering **30,000+ movies and TV titles**.
+Technologies
 
-**What I worked on:**
+Languages
 
-* 🤖 Built a **hybrid recommendation system**
-* 🔎 Combined **content-based filtering using TF-IDF** with **collaborative filtering using ALS**
-* 👤 Implemented user authentication, profiles, ratings, and watchlists
-* ⚡ Built REST APIs using **FastAPI**
-* 🗄️ Designed backend data access using **SQLAlchemy + SQLite**
-* 🎞️ Integrated the **TMDB API** for metadata, cast, crew, trailers, reviews, providers, and similar titles
-* 🚀 Deployed the application as a production-ready full-stack application
+Python C++ C JavaScript TypeScript SQL
 
-**Tech:** `Python` `FastAPI` `React` `Scikit-learn` `SQLAlchemy` `SQLite` `JWT` `REST APIs` `Tailwind CSS`
+ML & deep learning
 
-<p>
-  <a href="https://tv-shows-recommendation-system.vercel.app/">
-    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-000000?style=flat&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://github.com/princeshs/tv_shows_recommendation_system">
-    <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=flat&logo=github&logoColor=white"/>
-  </a>
-</p>
+PyTorch GPyTorch scikit-learn XGBoost NumPy Pandas SHAP LIME
 
----
+LLM & retrieval systems
 
-## 🧠 Current Technical Focus
+LangGraph Hybrid RAG GraphRAG Qdrant Neo4j
 
-My current semester is focused on the intersection of **AI and systems**:
+Backend & web
 
-| Area                    | Focus                                                   |
-| ----------------------- | ------------------------------------------------------- |
-| 🤖 Machine Learning     | Model development, learning algorithms, evaluation      |
-| 🧠 NLP                  | Language representations, text processing, NLP systems  |
-| 🖥️ Operating Systems   | Processes, memory, concurrency, system abstractions     |
-| 🌐 Computer Networks    | Protocols, communication, networking fundamentals       |
-| 🧩 Algorithms           | Problem solving, complexity, efficient algorithms       |
-| 💻 Software Engineering | Backend systems, APIs, databases, scalable applications |
+FastAPI React Node.js Express Socket.IO Streamlit REST APIs
 
-I'm particularly interested in the connection between **intelligent models and the systems that run them**.
+Data & development
 
----
+MongoDB MySQL SQLite Git GitHub Linux
 
-## 📚 Coursework
+Currently studying: Transformer internals, deep learning, information retrieval, and efficient LLM inference.
+Core foundations: Data structures & algorithms, machine learning, NLP, operating systems, computer networks, databases, probability, and linear algebra.
 
-### 🔥 Current
+Beyond the code
 
-* Machine Learning
-* Natural Language Processing
-* Operating Systems
-* Computer Networks
+Bihar Mathematics Olympiad 2021: State Rank 1
 
-### 📖 Completed / Relevant
+IOQJS 2021: Qualified; among the top 10% in Bihar
 
-* Data Structures & Algorithms
-* Database Management Systems
-* Artificial Intelligence
-* Deep Learning
-* Web Services
-* Formal Languages & Automata Theory
-* Probability & Statistics
-* Linear Algebra
-* Data Analytics & Visualization
+INMO 2020: Participated
 
----
+Certifications: Machine Learning Specialization (Stanford Online / DeepLearning.AI); Deep Learning (DeepLearning.AI)
 
-## 🛠️ Technical Skills
+IIT Patna: Former MPR Manager, E-Cell (E-Summit 2026); former Syahi core member and NSS volunteer; Inter-IIT Cultural Meet 7.0 logistics and hospitality team (3,000+ participants)
 
-### 💻 Programming Languages
+<div align="center">
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat\&logo=c%2B%2B\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat\&logo=python\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat\&logo=typescript\&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat\&logo=gnubash\&logoColor=white)
+Interested in AI/ML, LLM engineering, and software development opportunities.
 
-### 🤖 AI / Data Science
+Explore my repositories · Connect on LinkedIn
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat\&logo=scikit-learn\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat\&logo=tensorflow\&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat\&logo=pytorch\&logoColor=white)
-
-### 🌐 Web / Backend
-
-![React](https://img.shields.io/badge/React-20232A?style=flat\&logo=react\&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat\&logo=node.js\&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat\&logo=express\&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat\&logo=fastapi\&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat\&logo=flask\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat\&logo=streamlit\&logoColor=white)
-
-### 🗄️ Databases & Infrastructure
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat\&logo=mongodb\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat\&logo=mysql\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat\&logo=linux\&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)
-
----
-
-## 🏆 Achievements
-
-* 🥇 **State Rank 1 — Bihar Mathematics Olympiad (BMO 2021)**
-* 📘 **Qualified IOQJS'21**, ranked among the state-wise top 10%
-* 🧮 **Appeared for INMO'20**
-* 🥈 **2nd Position — Slogan Writing Competition**, NSS × NYKS, IIT Patna
-
----
-
-## 📜 Certifications
-
-* 🎓 **Machine Learning Specialization** — Stanford Online
-* 🧠 **Deep Learning Certification** — DeepLearning.AI
-
----
-
-## 🏛️ Leadership & Campus Activities
-
-### 🚀 Entrepreneurship Cell, IIT Patna
-
-**MPR Manager — E-Summit'26**
-*Apr 2025 – Apr 2026*
-
-Contributed to the management and execution of **E-Summit'26** as part of the Entrepreneurship Cell.
-
-### 🏛️ National Service Scheme — IIT Patna
-
-**Volunteer**
-*Aug 2024 – Apr 2025*
-
-Contributed to NSS activities and student-led social initiatives.
-
-### ✍️ Syahi — Literary Club, IIT Patna
-
-**Core Member**
-*Mar 2025 – Nov 2025*
-
-Contributed to literary and creative initiatives as part of the core team.
-
-### 🎭 Inter-IIT Cultural Meet 7.0
-
-**Organising Team Member**
-*Dec 2024*
-
-Worked on **logistics and hospitality for 3,000+ participants** during the Inter-IIT Cultural Meet 7.0.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=princeshs&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princeshs&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=princeshs.princeshs&left_color=gray&right_color=blue&left_text=Visitors"/>
-</p>
-
----
-
-## 🌱 What I'm Building Toward
-
-I'm working toward becoming a stronger **ML / AI engineer with solid systems fundamentals**.
-
-My learning path currently looks like:
-
-```text
-Mathematics
-    ↓
-Algorithms & Data Structures
-    ↓
-Machine Learning & NLP
-    ↓
-Software Engineering
-    ↓
-Operating Systems & Networks
-    ↓
-Scalable AI Systems
-```
-
-The goal isn't just to use existing tools — it's to understand the **algorithms, models, and systems underneath them** and build things that are reliable, efficient, and useful.
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://github.com/princeshs">
-    <img src="https://img.shields.io/badge/GitHub-princeshs-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/prince-kumar-iitp">
-    <img src="https://img.shields.io/badge/LinkedIn-Prince%20Kumar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:princevippassana@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<p align="center">
-  <i>"Strong fundamentals build powerful intelligence."</i>
-</p>
+</div>
