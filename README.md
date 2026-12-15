@@ -328,7 +328,6 @@ Latency, Throughput & Memory Benchmarking
 - 🥇 **State Rank 1** — Bihar Mathematics Olympiad 2021
 - 📘 **IOQJS 2021** — Among the top 10% in Bihar
 - 🧮 **INMO 2020** — Participated in Indian National Mathematics Olympiad
-- 🥈 **Second Position** — NSS × NYKS Slogan Writing Competition, IIT Patna
 
 ## 🎓 Certifications
 
@@ -340,9 +339,8 @@ Latency, Throughput & Memory Benchmarking
 | Organization | Position |
 |:---|:---|
 | Entrepreneurship Cell, IIT Patna | Former MPR Manager — E-Summit 2026 |
-| Syahi — Literary Club | Former Core Member |
 | National Service Scheme | Former Volunteer |
-| Inter-IIT Cultural Meet 7.0 | Logistics & Hospitality Team — 3,000+ participants |
+| Inter-IIT Cultural Meet 7.0 | Events & Logistics Team — 3,000+ participants |
 
 ---
 
